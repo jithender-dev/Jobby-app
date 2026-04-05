@@ -1,0 +1,75 @@
+.jobs-container {
+  display: flex;
+  background: #000;
+  color: #fff;
+  min-height: 100vh;
+}
+.filters-section {
+  width: 25%;
+  padding: 20px;
+}
+.jobs-section {
+  width: 75%;
+  padding: 20px;
+}
+.profile-card {
+  background: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  padding: 20px;
+  border-radius: 10px;
+  color: #000;
+}
+.profile-img {
+  width: 50px;
+}
+.filter-heading {
+  margin-top: 20px;
+}
+.filters-list {
+  list-style: none;
+  padding: 0;
+}
+.search-bar {
+  display: flex;
+  margin-bottom: 20px;
+}
+.search-bar input {
+  flex: 1;
+  padding: 8px;
+}
+.search-bar button {
+  background: #272727;
+  color: #fff;
+  padding: 8px;
+}
+.jobs-list {
+  list-style: none;
+  padding: 0;
+}
+.job-card {
+  background: #272727;
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.job-header {
+  display: flex;
+  align-items: center;
+}
+.company-logo {
+  width: 50px;
+  margin-right: 10px;
+}
+.failure-view {
+  text-align: center;
+}
+.no-jobs-view {
+  text-align: center;
+}
+.loader-container {
+  display: flex;
+  justify-content: center;
+}
+.profile-failure {
+  text-align: center;
+}

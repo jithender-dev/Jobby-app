@@ -1,0 +1,22 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #272727;
+}
+.logo {
+  width: 100px;
+}
+.links a {
+  color: #fff;
+  margin-right: 15px;
+  text-decoration: none;
+}
+.logout-btn {
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+}
